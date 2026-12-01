@@ -1967,7 +1967,7 @@ function frame(){
 
 /* ================= online: player names + leaderboard ================= */
 // From Supabase: Project Settings -> API keys. The Project URL and the anon (publishable) key are safe to put here.
-const LB = {url: "", key: ""};
+const LB = {url: "https://qcwrkqcoehmpftdwwkwj.supabase.co", key: "sb_publishable_S1aFNRGCgsl8yxPbBEGd6g_g6iJyaj9"};
 const online = () => !!(LB.url && LB.key);
 let me = store.get('me', null); if(!me || !me.id || !me.token) me = null;
 let joining = null, joinFailed = false, submitTimer = null, lbTab = 'snow', lbReq = 0;

@@ -45,7 +45,7 @@ The leaderboard and names use a free [Supabase](https://supabase.com) database. 
 1. Create a Supabase project, open the SQL Editor, paste in `supabase/leaderboard.sql` and run it.
 2. Put the project URL and the publishable (anon) key into the `LB` line near the top of the game script in `index.html`.
 
-Until that's done, the game works normally and the online parts stay hidden.
+Until that's done, the game works normally and the online parts stay hidden. This copy of the game is already connected to its Supabase project.
 
 ## Built with
 
