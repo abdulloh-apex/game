@@ -1,12 +1,12 @@
 # Powder Rush
 
-**Made by Abdulloh**
+**Made by Abdulloh and Henry**
 
-Powder Rush is a 3D sledding game that runs in your browser. You ride down an endless snowy mountain in first person, dodging trees, rocks and snowmen. You can jump off ramps, do backflips and collect gifts to buy new sleds.
+Powder Rush is a 3D sledding game that runs in your browser. You ride down an endless mountain in first person, dodging obstacles, launching off ramps, landing tricks and collecting gifts and coins to buy new sleds. There are two maps: a snowy forest and a desert full of cactuses.
 
 ## Play
 
-Open `index.html` in a modern browser, or play online at **https://abdulloh-apex.github.io/game/** (once GitHub Pages is turned on).
+Open `index.html` in a modern browser, or play online at **https://abdulloh-apex.github.io/game/**.
 
 ## Controls
 
@@ -14,18 +14,26 @@ Open `index.html` in a modern browser, or play online at **https://abdulloh-apex
 |---|---|---|
 | Steer | ← → or A / D | Hold the left or right side of the screen |
 | Hop | Space | Swipe up |
-| Backflip (after a ramp) | Space in the air | Swipe up in the air |
+| Backflip (after a ramp) | Space in the air | Swipe up in the air, or the Flip button |
+| Spin | X in the air (Q / E pick the direction) | Swipe sideways in the air, or the Spin button |
+| Grab | C in the air | Swipe down in the air, or the Grab button |
+| UFO powers | G ghost · B ultra speed · F fly | Buttons on the right |
 | Pause | P or Esc | Pause button |
 | Mute | M | Sound button in the menu |
 
+Stack several tricks in one jump for a big combo, but finish every trick before you land.
+
 ## Features
 
-- First-person rider view, with a crash camera that shows your wipeouts
-- Endless snowy forest full of trees, rocks, stumps, branches, logs, fences and cabins
-- Ramps, backflips with combos, big-air bonuses and close-call bonuses
-- A garage with 10 sleds to buy, from the free Pinewood up to the Golden Sleigh
-- Sound effects, falling snow, snow spray and sled tracks
-- Saves your best score, gifts and sleds in your browser
+- Two maps, picked at the top of the menu. The game remembers your choice.
+  - **Snow Peak:** pine forest, rocks, stumps, snowmen and cabins. You collect gifts.
+  - **Desert Dunes:** a big sun, saguaro and prickly pear cactuses, Joshua trees, agave, yucca, ocotillo, rolling tumbleweeds, red rocks, hoodoos, mesas, cow skulls, palm trees, adobe houses and windmills. You collect coins.
+- Tricks: backflips off ramps, spins and grabs off any jump, combos and stacked-trick bonuses
+- Missions that pay bonus gifts or coins, with harder ones as you go
+- A garage on each map: 10 snow sleds bought with gifts and 8 desert sleds bought with coins (Sandboard, Cardboard Box, Cactus Cruiser, Sand Rail, Magic Carpet, Golden Scarab, Pharaoh's Barge, Sun Chariot)
+- A legendary UFO for both maps with ghost mode, ultra speed and fly mode. It costs 10,000,000 coins, or you can unlock it with a secret code in the Codes menu.
+- First-person rider view, crash camera, sound effects, falling snow, sand spray and sled tracks
+- Saves your best scores, gifts, coins, sleds and missions in your browser. Saves from older versions carry over.
 
 ## Built with
 
