@@ -34,6 +34,18 @@ Stack several tricks in one jump for a big combo, but finish every trick before 
 - A legendary UFO for both maps with ghost mode, ultra speed and fly mode. It costs 10,000,000 coins, or you can unlock it with a secret code in the Codes menu.
 - First-person rider view, crash camera, sound effects, falling snow, sand spray and sled tracks
 - Saves your best scores, gifts, coins, sleds and missions in your browser. Saves from older versions carry over.
+- Online leaderboard with Snow Peak, Desert, Gifts and Coins tabs. UFO scores get a UFO badge.
+- Player names: everyone starts as "Player N" and can pick their own name. Names are one per person (look-alike copies count as the same name) and rude words are blocked.
+- A blue verified checkmark for players who redeem a secret code
+
+## Leaderboard setup
+
+The leaderboard and names use a free [Supabase](https://supabase.com) database. Players never sign in.
+
+1. Create a Supabase project, open the SQL Editor, paste in `supabase/leaderboard.sql` and run it.
+2. Put the project URL and the publishable (anon) key into the `LB` line near the top of the game script in `index.html`.
+
+Until that's done, the game works normally and the online parts stay hidden.
 
 ## Built with
 

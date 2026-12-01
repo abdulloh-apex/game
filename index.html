@@ -137,6 +137,34 @@ kbd{font-family:inherit;font-weight:900;background:#fff;border:2px solid var(--i
 .credit img{height:26px;width:auto;display:block;margin-left:8px}
 .credit span{font-weight:900;font-size:14px;letter-spacing:.06em;color:#fff}
 @media (max-width:640px){.credit{top:auto;bottom:74px}.credit img{height:22px}.credit span{font-size:12px}}
+/* ---- names + leaderboard ---- */
+.pbar{display:flex;align-items:center;gap:8px}
+.nameBtn{font-size:17px;padding:6px 10px 6px 6px;background:#fff;text-transform:none;letter-spacing:0;gap:9px;max-width:100%}
+.nameBtn .av{width:30px;height:30px;flex:none;border-radius:50%;background:var(--mustard);border:2px solid var(--ink);display:grid;place-items:center;font-weight:900;font-size:15px}
+.nameBtn .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:210px}
+.nameBtn .ed{font-size:11px;background:var(--ink);color:#fff;border-radius:6px;padding:3px 7px;letter-spacing:.06em}
+.sndI{width:42px;height:38px;padding:0;background:#fff;box-shadow:0 4px 0 var(--ink);border-radius:30px}
+.sndI svg{width:22px;height:22px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0 10px}
+.tab{font-size:11px;padding:7px 2px;background:#fff;box-shadow:0 3px 0 var(--ink);gap:3px;flex-direction:column;border-radius:10px}
+.tab svg{width:22px;height:22px}
+.tab.on{background:var(--ink);color:#fff}
+.lb{display:flex;flex-direction:column;gap:6px;max-height:min(44vh,420px);overflow:auto;text-align:left;padding:2px 4px 4px 2px}
+.lr{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;background:#fff;border:3px solid var(--ink);border-radius:10px;padding:5px 10px 5px 6px;font-weight:900}
+.lr .rk{width:32px;height:32px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-size:13px;background:#efe9dc}
+.lr.r1 .rk{background:var(--mustard)}.lr.r2 .rk{background:#cfd6e0}.lr.r3 .rk{background:#e0a274}
+.lr .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px}
+.lr .you{font-size:10px;background:var(--red);color:#fff;border-radius:6px;padding:2px 6px;margin-left:6px;vertical-align:2px}
+.lr .val{display:flex;align-items:center;gap:6px;font-size:16px}
+.lr .val svg{width:20px;height:20px}
+.lr.me{background:#fff3cc}
+.ufoB{font-size:10px;background:linear-gradient(90deg,#5b6cff,#39c6ff);color:#fff;border:2px solid var(--ink);border-radius:6px;padding:1px 5px;letter-spacing:.06em}
+.vb{width:19px;height:19px;flex:none;display:inline-block;vertical-align:-4px;margin-left:5px}
+.nameBtn .vb{width:22px;height:22px;margin-left:-3px}
+.lbMe{margin-top:10px;font-weight:900;font-size:14px;min-height:18px}
+.lbMsg{padding:26px 10px;font-weight:700;color:#3d4a63;text-align:center}
+.rankLine{display:flex;justify-content:center;align-items:center;gap:8px;font-weight:900;font-size:15px;margin:-4px 0 12px}
+.rankLine svg{width:22px;height:22px}
 #loading{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:#cfdfec;font-weight:900;font-size:26px}
 @media (max-width:640px){
   #menu .col{left:50%;transform:translate(-50%,-50%);gap:9px}
@@ -151,6 +179,8 @@ kbd{font-family:inherit;font-weight:900;background:#fff;border:2px solid var(--i
   .info .nm{font-size:24px}
   #ufoBtns{right:10px}
   #trickBtns{bottom:118px}
+  #board .fs,#name .fs,#codes .fs,#missions .fs{font-size:36px}
+  .tab{font-size:10px}
   #garage .bar{bottom:118px}
   #ufoBtns .b{min-width:0;font-size:12px}
 }
@@ -175,6 +205,10 @@ kbd{font-family:inherit;font-weight:900;background:#fff;border:2px solid var(--i
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#f2b134" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g></symbol>
   <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V3" stroke="#14213d" stroke-width="2.6" stroke-linecap="round"/><path d="M6 4h12l-3 4 3 4H6z" fill="#e63b2e" stroke="#14213d" stroke-width="2.2" stroke-linejoin="round"/></symbol>
   <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="4.5" fill="#f2b134" stroke="#14213d" stroke-width="2.2"/><path d="M12.5 12H22M18 12v3.5M21 12v2.5" stroke="#14213d" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-snd" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#14213d"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="#14213d" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#14213d"/><path d="m16 9 5 6m0-6-5 6" stroke="#14213d" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="#14213d"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z" fill="#14213d"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polygon points="12.00,1.00 14.38,3.11 17.50,2.47 18.51,5.49 21.53,6.50 20.89,9.62 23.00,12.00 20.89,14.38 21.53,17.50 18.51,18.51 17.50,21.53 14.38,20.89 12.00,23.00 9.62,20.89 6.50,21.53 5.49,18.51 2.47,17.50 3.11,14.38 1.00,12.00 3.11,9.62 2.47,6.50 5.49,5.49 6.50,2.47 9.62,3.11" fill="#1d96f2" stroke="#1d96f2" stroke-width="1.6" stroke-linejoin="round"/><path d="M7.6 12.4l3 2.9 5.9-6.1" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2" fill="#14213d"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="#14213d" stroke-width="2.6"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 4 7 12l8 8" fill="none" stroke="#14213d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8" fill="none" stroke="#14213d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -206,6 +240,7 @@ kbd{font-family:inherit;font-weight:900;background:#fff;border:2px solid var(--i
 
 <div id="menu" class="screen hidden">
   <div class="col">
+    <div class="pbar hidden" id="pbar"><button class="b nameBtn" id="nameBtn"><span class="av" id="pAv">P</span><span class="nm" id="pName">Player</span><svg class="vb hidden" id="pVer" aria-label="Verified"><use href="#i-check"/></svg><span class="ed">EDIT</span></button></div>
     <div class="mapPick"><span class="lbl">MAP</span>
       <button class="b mapBtn" id="mapSnow"><svg><use href="#i-snow"/></svg>Snow Peak</button>
       <button class="b mapBtn" id="mapDesert"><svg><use href="#i-sun"/></svg>Desert Dunes</button>
@@ -215,6 +250,7 @@ kbd{font-family:inherit;font-weight:900;background:#fff;border:2px solid var(--i
       <div class="chip"><svg><use href="#i-gift"/></svg><span id="mGifts">0</span></div>
       <div class="chip"><svg><use href="#i-coin"/></svg><span id="mCoins">0</span></div>
       <div class="chip"><svg><use href="#i-trophy"/></svg><span id="mBest">0</span></div>
+      <button class="b sndI" id="sndToggle" aria-label="Sound"><svg><use id="sndUse" href="#i-snd"/></svg></button>
     </div>
     <button class="b red big" id="play">Ride</button>
     <div class="row2">
@@ -222,8 +258,8 @@ kbd{font-family:inherit;font-weight:900;background:#fff;border:2px solid var(--i
       <button class="b yel mid" id="toMissions"><svg style="width:22px;height:22px"><use href="#i-flag"/></svg>Missions</button>
     </div>
     <div class="row2">
+      <button class="b wht mid hidden" id="toBoard"><svg style="width:22px;height:22px"><use href="#i-trophy"/></svg>Leaderboard</button>
       <button class="b wht mid" id="toCodes"><svg style="width:22px;height:22px"><use href="#i-key"/></svg>Codes</button>
-      <button class="b wht mid" id="sndToggle">Sound: <span id="sndName">On</span></button>
     </div>
     <div class="box ctl">
       <div class="k"><kbd>←</kbd> <kbd>→</kbd> steer &nbsp; <kbd>SPACE</kbd> hop &nbsp; <kbd>P</kbd> pause<br>In the air: <kbd>SPACE</kbd> backflip (off ramps) &nbsp; <kbd>X</kbd> spin &nbsp; <kbd>C</kbd> grab</div>
@@ -274,6 +310,31 @@ kbd{font-family:inherit;font-weight:900;background:#fff;border:2px solid var(--i
   </div>
 </div>
 
+<div id="name" class="screen hidden">
+  <div class="box center">
+    <div class="fs" style="font-size:48px">YOUR NAME</div>
+    <div class="sub">This is how you show up on the leaderboard. Use 3 to 16 letters or numbers, and keep it friendly!</div>
+    <input id="nameIn" class="codeIn" maxlength="16" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type a name">
+    <div class="codeMsg" id="nameMsg"></div>
+    <div class="btnrow"><button class="b red" id="nameGo">Save</button><button class="b wht" id="nameClose">Back</button></div>
+  </div>
+</div>
+
+<div id="board" class="screen hidden">
+  <div class="box center">
+    <div class="fs" style="font-size:44px">LEADERBOARD</div>
+    <div class="tabs" id="lbTabs">
+      <button class="b tab" data-tab="snow"><svg><use href="#i-snow"/></svg>Snow Peak</button>
+      <button class="b tab" data-tab="desert"><svg><use href="#i-sun"/></svg>Desert</button>
+      <button class="b tab" data-tab="gifts"><svg><use href="#i-gift"/></svg>Gifts</button>
+      <button class="b tab" data-tab="coins"><svg><use href="#i-coin"/></svg>Coins</button>
+    </div>
+    <div class="lb" id="lbList"></div>
+    <div class="lbMe" id="lbMe"></div>
+    <div class="btnrow" style="margin-top:12px"><button class="b wht" id="boardClose">Back</button></div>
+  </div>
+</div>
+
 <div id="pause" class="screen hidden">
   <div class="box center">
     <div class="fs" style="font-size:56px">PAUSED</div>
@@ -288,6 +349,7 @@ kbd{font-family:inherit;font-weight:900;background:#fff;border:2px solid var(--i
     <div class="nb hidden" id="nb">NEW BEST</div>
     <div class="grid3"><div>DISTANCE<b id="oDist">0</b></div><div>TRICKS<b id="oTricks">0</b></div><div>CLOSE CALLS<b id="oNear">0</b></div></div>
     <div class="earn" id="earn"></div>
+    <div class="rankLine hidden" id="oRank"></div>
     <div class="mlist" id="oMis"></div>
     <div class="btnrow"><button class="b red" id="again">Ride again</button><button class="b yel" id="oGarage">Garage</button><button class="b wht" id="oMenu">Menu</button></div>
   </div>
@@ -352,7 +414,8 @@ const listFor = m => (m==='snow' ? SNOW_SLEDS : DESERT_SLEDS).concat([UFO_SLED])
 const wal = {gift: store.get('wallet', 0), coin: store.get('coins', 0)};
 function saveWal(){ store.set('wallet', wal.gift); store.set('coins', wal.coin); }
 const bestOf = {snow: store.get('best', 0), desert: store.get('bestD', 0)};
-function saveBest(){ store.set('best', bestOf.snow); store.set('bestD', bestOf.desert); }
+const bestUfo = Object.assign({snow:false, desert:false}, store.get('bestUfo', {}));
+function saveBest(){ store.set('best', bestOf.snow); store.set('bestD', bestOf.desert); store.set('bestUfo', bestUfo); }
 let owned = store.get('owned', ['pine']); if(!Array.isArray(owned)) owned = ['pine'];
 for(const id of ['pine','sand']) if(!owned.includes(id)) owned.push(id);
 const eq = {snow: store.get('equipped', 'pine'), desert: store.get('equippedD', 'sand')};
@@ -1501,7 +1564,7 @@ function missionList(el){
 }
 
 /* ================= UI ================= */
-const SCREENS = ['menu','garage','over','pause','missions','codes'];
+const SCREENS = ['menu','garage','over','pause','missions','codes','name','board'];
 function show(id){
   SCREENS.forEach(k=>$(k).classList.toggle('hidden', k!==id));
   $('hud').classList.toggle('hidden', !(S.mode==='play' || S.mode==='crash'));
@@ -1509,7 +1572,7 @@ function show(id){
 function pop(text, cls=''){ const d=document.createElement('div'); d.className='pop '+cls; d.textContent=text; $('pops').appendChild(d); setTimeout(()=>d.remove(), cls==='m'?1900:1100); }
 function refreshMenu(){
   $('mGifts').textContent = wal.gift.toLocaleString(); $('mCoins').textContent = wal.coin.toLocaleString();
-  $('mBest').textContent = bestOf[MAP].toLocaleString(); $('sndName').textContent = muted ? 'Off' : 'On';
+  $('mBest').textContent = bestOf[MAP].toLocaleString(); $('sndUse').setAttribute('href', muted ? '#i-mute' : '#i-snd');
 }
 function statRow(label, v){ v = Math.max(0, Math.min(1, v)); return `<div class="st${v>=1?' max':''}"><span>${label}</span><i><b style="width:${Math.round(Math.max(.04,v)*100)}%"></b></i></div>`; }
 function refreshGarage(){
@@ -1530,11 +1593,11 @@ function refreshGarage(){
   const by = $('gBuy'); if(by) by.onclick = ()=>{
     if(wal[s.cur] < s.price){ sfx.no(); by.animate([{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'none'}],{duration:200}); return; }
     wal[s.cur] -= s.price; owned.push(s.id); eq[MAP] = s.id; if(s.ufo) eq.snow = eq.desert = 'ufo';
-    saveWal(); saveEq(); sfx.buy(); refreshGarage(); };
+    saveWal(); saveEq(); sfx.buy(); refreshGarage(); submitSoon(); };
   equipModel(s.id);
 }
 function openGarage(){ initAudio(); S.mode = 'garage'; garageIdx = Math.max(0, listFor(MAP).findIndex(s=>s.id===eq[MAP])); refreshGarage(); show('garage'); }
-function openMenu(){ S.mode = 'menu'; S.paused = false; modal = null; refreshMissions(); resetWorld(); equipModel(eq[MAP]); refreshMenu(); show('menu'); }
+function openMenu(){ S.mode = 'menu'; S.paused = false; modal = null; refreshMissions(); resetWorld(); equipModel(eq[MAP]); refreshMenu(); refreshName(); show('menu'); submitSoon(); }
 function start(){
   if(modal) return;
   initAudio(); sfx.click(); if(document.activeElement) document.activeElement.blur();
@@ -1550,16 +1613,26 @@ function openCodes(){ initAudio(); sfx.click(); modal = 'codes'; show('codes'); 
 function closeModal(){ modal = null; if(document.activeElement) document.activeElement.blur(); sfx.click(); show('menu'); refreshMenu(); }
 const CODE_H = 4234246418;
 function hashCode(s){ let h = 5381; for(let i=0;i<s.length;i++) h = ((h<<5) + h + s.charCodeAt(i))|0; return h>>>0; }
+let redeeming = false;
 function redeem(){
-  const inp = $('codeIn'), msg = $('codeMsg'), v = inp.value.trim().toLowerCase(); if(!v) return;
+  const inp = $('codeIn'), msg = $('codeMsg'), v = inp.value.trim().toLowerCase(); if(!v || redeeming) return;
+  const say = (t, c) => { msg.innerHTML = t; msg.style.color = c; };
+  const bad = () => { sfx.no(); say('That code doesn\'t work.', 'var(--red)');
+    inp.animate([{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(-4px)'},{transform:'none'}],{duration:260}); };
   if(hashCode(v) === CODE_H){
-    if(owned.includes('ufo')){ msg.textContent = 'You already have the UFO. Go fly it!'; msg.style.color = 'var(--pine)'; sfx.click(); return; }
+    if(owned.includes('ufo')){ say('You already have the UFO. Go fly it!', 'var(--pine)'); sfx.click(); return; }
     owned.push('ufo'); eq.snow = eq.desert = 'ufo'; saveEq(); sfx.buy(); equipModel('ufo');
-    msg.textContent = 'UFO UNLOCKED! It\'s equipped on both maps.'; msg.style.color = 'var(--pine)';
-  } else {
-    sfx.no(); msg.textContent = 'That code doesn\'t work.'; msg.style.color = 'var(--red)';
-    inp.animate([{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(-4px)'},{transform:'none'}],{duration:260});
+    say('UFO UNLOCKED! It\'s equipped on both maps.', 'var(--pine)');
+    return;
   }
+  if(!online()) return bad();
+  redeeming = true; say('Checking…', 'var(--ink)');
+  verifyCode(v).then(r=>{
+    if(r === 'ok'){ sfx.buy(); say('VERIFIED! You got the blue checkmark ' + VB, 'var(--pine)'); }
+    else if(r === 'already'){ sfx.click(); say('You already have the blue checkmark ' + VB, 'var(--pine)'); }
+    else if(r === 'net') say('Can\'t check that code right now. Try again later.', 'var(--red)');
+    else bad();
+  }).finally(()=>{ redeeming = false; });
 }
 function refreshUfoBtns(){
   $('ufoBtns').classList.toggle('hidden', !(curSled().ufo && S.mode==='play'));
@@ -1600,7 +1673,7 @@ function crash(why){
 function gameOver(){
   S.mode = 'over';
   const sc = score(), nb = sc > bestOf[MAP];
-  if(nb){ bestOf[MAP] = sc; saveBest(); }
+  if(nb){ bestOf[MAP] = sc; bestUfo[MAP] = !!curSled().ufo; saveBest(); }
   const cur = MAPS[MAP].cur, earned = R.picks + R.flips;
   wal[cur] += earned; saveWal();
   $('why').textContent = S.why; $('final').textContent = sc.toLocaleString(); $('nb').classList.toggle('hidden', !nb);
@@ -1610,6 +1683,7 @@ function gameOver(){
     (next ? (wal[cur] >= next.price ? ` &nbsp;·&nbsp; <b>${next.name} is ready in the Garage</b>` : ` &nbsp;·&nbsp; ${(next.price-wal[cur]).toLocaleString()} to ${next.name}`) : '');
   missionList($('oMis'));
   show('over');
+  afterRunOnline();
 }
 
 /* ================= tricks ================= */
@@ -1668,7 +1742,7 @@ function land(g, st){
 /* ================= input ================= */
 addEventListener('keydown', e=>{
   if(e.target && e.target.tagName === 'INPUT'){
-    if(e.code==='Enter' || e.code==='NumpadEnter'){ e.preventDefault(); redeem(); }
+    if(e.code==='Enter' || e.code==='NumpadEnter'){ e.preventDefault(); if(e.target.id==='nameIn') saveName(); else redeem(); }
     if(e.code==='Escape') closeModal();
     return;
   }
@@ -1890,7 +1964,176 @@ function frame(){
   requestAnimationFrame(frame);
 }
 
-applyTheme(); refreshMissions(); equipModel(eq[MAP]); resetWorld(); refreshMenu();
+
+/* ================= online: player names + leaderboard ================= */
+// From Supabase: Project Settings -> API keys. The Project URL and the anon (publishable) key are safe to put here.
+const LB = {url: "", key: ""};
+const online = () => !!(LB.url && LB.key);
+let me = store.get('me', null); if(!me || !me.id || !me.token) me = null;
+let joining = null, joinFailed = false, submitTimer = null, lbTab = 'snow', lbReq = 0;
+
+async function rpc(fn, args){
+  const h = {'Content-Type':'application/json', apikey:LB.key};
+  if(LB.key.startsWith('eyJ')) h.Authorization = 'Bearer ' + LB.key;
+  const ctl = new AbortController(), to = setTimeout(()=>ctl.abort(), 10000);
+  try{
+    const r = await fetch(LB.url.replace(/\/+$/, '') + '/rest/v1/rpc/' + fn, {method:'POST', headers:h, body:JSON.stringify(args || {}), signal:ctl.signal});
+    if(!r.ok) throw new Error(fn + ' ' + r.status);
+    return await r.json();
+  } finally { clearTimeout(to); }
+}
+const esc = s => String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function refreshName(){
+  $('pbar').classList.toggle('hidden', !online());
+  $('toBoard').classList.toggle('hidden', !online());
+  $('pName').textContent = me ? me.name : joinFailed ? 'Offline' : 'Joining…';
+  $('pAv').textContent = (me ? me.name : 'P').trim().charAt(0).toUpperCase();
+  $('pVer').classList.toggle('hidden', !(me && me.verified));
+}
+const VB = '<svg class="vb" aria-label="Verified"><use href="#i-check"/></svg>';
+// on start: refresh your name and checkmark from the server (and rejoin if the server forgot you)
+async function syncMe(){
+  if(!online() || !me) return ensureJoined();
+  try{
+    const r = await rpc('pr_me', {p_id:me.id, p_token:me.token});
+    if(r && r.ok){ me.name = r.name; me.verified = !!r.verified; store.set('me', me); joinFailed = false; refreshName(); submitSoon(); }
+    else if(r && r.error === 'auth'){ me = null; store.set('me', null); refreshName(); return ensureJoined(); }
+  }catch(e){ joinFailed = true; refreshName(); }
+}
+// the checkmark code is checked by the server, so it isn't written anywhere in the game
+async function verifyCode(code){
+  if(!online()) return 'bad';
+  if(me && me.verified) return 'already';
+  const p = await ensureJoined(); if(!p) return 'net';
+  try{
+    const r = await rpc('pr_verify', {p_id:p.id, p_token:p.token, p_code:code});
+    if(r && r.ok){ me.verified = true; store.set('me', me); refreshName(); return 'ok'; }
+    return r && r.error === 'auth' ? 'net' : 'bad';
+  }catch(e){ return 'net'; }
+}
+function ensureJoined(){
+  if(!online()) return Promise.resolve(null);
+  if(me) return Promise.resolve(me);
+  if(joining) return joining;
+  joining = rpc('pr_join').then(r=>{
+    if(r && r.id && r.token){ me = {id:r.id, token:r.token, name:r.name}; store.set('me', me); joinFailed = false; refreshName(); submitNow(); }
+    return me;
+  }).catch(()=>{ joinFailed = true; refreshName(); return null; }).finally(()=>{ joining = null; });
+  return joining;
+}
+// sends your best scores and how many gifts/coins you have (old saves get uploaded the first time too)
+async function submitNow(retry=true){
+  if(!online()) return false;
+  const p = await ensureJoined(); if(!p) return false;
+  try{
+    const r = await rpc('pr_submit', {p_id:p.id, p_token:p.token, p_snow:bestOf.snow, p_snow_ufo:!!bestUfo.snow,
+      p_desert:bestOf.desert, p_desert_ufo:!!bestUfo.desert, p_gifts:wal.gift, p_coins:wal.coin});
+    if(r && r.error === 'auth' && retry){ me = null; store.set('me', null); refreshName(); return submitNow(false); }
+    return !!(r && r.ok);
+  }catch(e){ return false; }
+}
+function submitSoon(){ if(!online()) return; clearTimeout(submitTimer); submitTimer = setTimeout(()=>submitNow(), 1500); }
+
+/* ---- name rules (the database checks these again, so they can't be skipped) ---- */
+const BAD_SUB = ['fuck','fuk','fck','fvck','phuck','shit','bitch','biatch','cunt','dick','cocksuck','pussy','penis','vagina',
+  'porn','sex','nigg','nigr','faggot','fagot','retard','raper','rapist','whore','slut','bastard','asshole',
+  'dumbass','jackass','fatass','smartass','motherf','wank','twat','hitler','nazi','boob','nude','naked','horny',
+  'dildo','blowjob','jerkoff','jizz','testicle','butthole','milf','hentai','xxx','kkk',
+  'blyat','blyad','bljad','pizd','ebat','ebal','yebat','eblan','mudak','pidor','pidar','pidr','gandon',
+  'zalupa','shluh','dolboeb','jalab','qotaq'];
+const BAD_WHOLE = ['ass','arse','cum','tit','tits','hoe','hoes','sexy','damn','crap','cock','cocks','anal','anus','rape',
+  'fag','fags','piss','suka','hui','huy','kos','kir','sik','poo','butt'];
+const LEET = {'0':'o','1':'i','3':'e','4':'a','5':'s','7':'t','@':'a','$':'s','!':'i','|':'i','8':'b'};
+const normName = t => t.toLowerCase().replace(/[013457@$!|8]/g, c=>LEET[c]).replace(/[^a-z]/g, '');
+const squash = s => s.replace(/(.)\1+/g, '$1');
+const cleanName = n => String(n || '').replace(/\s+/g, ' ').trim();
+const KEYMAP = {'0':'o','1':'i','!':'i','|':'i','3':'e','@':'a','4':'a','$':'s','5':'s','7':'t','8':'b'};
+const nameKey = t => t.toLowerCase().replace(/[01!|3@4$578]/g, c=>KEYMAP[c]).replace(/[^a-z0-9]/g, '');
+function nameError(n){
+  const t = cleanName(n), lo = t.toLowerCase();
+  if(t.length < 3) return 'short';
+  if(t.length > 16) return 'long';
+  if(!/^[A-Za-z0-9 _.-]+$/.test(t) || !/[A-Za-z]/.test(t)) return 'chars';
+  const key = nameKey(t);
+  if(key.startsWith('player') || ['admin','owner','moderator','mod','system','powderrush'].includes(key)) return 'reserved';
+  const flat = normName(t), sq = squash(flat);
+  if(BAD_SUB.some(w=>flat.includes(w) || sq.includes(w))) return 'rude';
+  if(BAD_WHOLE.includes(flat) || BAD_WHOLE.includes(sq)) return 'rude';
+  for(const w of lo.split(/[ _.-]+/)){ const nw = normName(w); if(BAD_WHOLE.includes(nw) || BAD_WHOLE.includes(squash(nw))) return 'rude'; }
+  return null;
+}
+const NAME_MSG = {
+  short:'Names need at least 3 characters.', long:'Names can be up to 16 characters.',
+  chars:'Use letters and numbers. Spaces, - _ and . are OK too.', reserved:'That name is saved for something else. Pick another!',
+  rude:'Let\'s keep it friendly. Pick another name!', taken:'Someone already has that name. Try another one!',
+  auth:'Something went wrong. Try again in a moment.', net:'Can\'t reach the leaderboard right now. Try again later.'};
+
+function openName(){
+  if(!online()) return;
+  initAudio(); sfx.click(); modal = 'name'; show('name');
+  const i = $('nameIn'); i.value = me ? me.name : ''; $('nameMsg').textContent = '';
+  if(!touch) setTimeout(()=>{ i.focus(); i.select(); }, 60);
+  ensureJoined();
+}
+async function saveName(){
+  const inp = $('nameIn'), msg = $('nameMsg'), go = $('nameGo'), v = cleanName(inp.value);
+  const fail = k => { msg.textContent = NAME_MSG[k] || NAME_MSG.auth; msg.style.color = 'var(--red)'; sfx.no();
+    inp.animate([{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(-4px)'},{transform:'none'}],{duration:260}); };
+  if(go.disabled) return;
+  if(me && v === me.name){ closeModal(); return; }
+  const err = nameError(v); if(err) return fail(err);
+  go.disabled = true; msg.textContent = 'Checking…'; msg.style.color = 'var(--ink)';
+  try{
+    const p = await ensureJoined(); if(!p) return fail('net');
+    const r = await rpc('pr_rename', {p_id:p.id, p_token:p.token, p_name:v});
+    if(!r || !r.ok) return fail(r && r.error);
+    me.name = r.name; store.set('me', me); refreshName(); sfx.buy();
+    msg.textContent = 'Saved! You are ' + r.name + ' now.'; msg.style.color = 'var(--pine)';
+    setTimeout(()=>{ if(modal==='name') closeModal(); }, 900);
+  }catch(e){ fail('net'); }
+  finally{ go.disabled = false; }
+}
+
+/* ---- leaderboard ---- */
+const TAB_ICON = {snow:'#i-trophy', desert:'#i-trophy', gifts:'#i-gift', coins:'#i-coin'};
+function openBoard(){ if(!online()) return; initAudio(); sfx.click(); modal = 'board'; show('board'); lbTab = MAP; loadBoard(true); }
+async function loadBoard(sync){
+  for(const b of document.querySelectorAll('#lbTabs .tab')) b.classList.toggle('on', b.dataset.tab === lbTab);
+  const list = $('lbList'), meEl = $('lbMe'), req = ++lbReq, tab = lbTab;
+  list.innerHTML = '<div class="lbMsg">Loading…</div>'; meEl.textContent = '';
+  if(sync) await submitNow();
+  let r = null; try{ r = await rpc('pr_board', {p_tab:tab, p_limit:50, p_id: me ? me.id : null}); }catch(e){}
+  if(req !== lbReq) return;
+  if(!r){ list.innerHTML = `<div class="lbMsg">${NAME_MSG.net}</div>`; return; }
+  const rows = r.rows || [], mine = x => me && x.id === me.id;
+  list.innerHTML = rows.length ? rows.map(x=>`<div class="lr r${x.rank}${mine(x) ? ' me' : ''}"><div class="rk">${x.rank}</div>` +
+      `<div class="nm">${esc(x.name)}${x.verified ? VB : ''}${mine(x) ? '<span class="you">YOU</span>' : ''}</div>` +
+      `<div class="val">${x.ufo ? '<span class="ufoB">UFO</span>' : ''}<svg><use href="${TAB_ICON[tab]}"/></svg>${Number(x.value).toLocaleString()}</div></div>`).join('')
+    : '<div class="lbMsg">Nobody is here yet. Go ride and be the first!</div>';
+  const m = r.me, score = tab === 'snow' || tab === 'desert';
+  if(!me) meEl.textContent = '';
+  else if(m && m.value > 0) meEl.textContent = `You are #${m.rank} out of ${Number(r.total).toLocaleString()}` + (rows.some(mine) ? '' : ` with ${Number(m.value).toLocaleString()}`);
+  else meEl.textContent = score ? 'Finish a run to get on this board!' : `Collect some ${tab} to get on this board!`;
+  const mineRow = list.querySelector('.lr.me'); if(mineRow) mineRow.scrollIntoView({block:'nearest'});
+}
+async function afterRunOnline(){
+  const el = $('oRank'); el.classList.add('hidden');
+  if(!online()) return;
+  const ok = await submitNow(); if(!ok || !me) return;
+  const tab = MAP;
+  try{
+    const r = await rpc('pr_board', {p_tab:tab, p_limit:1, p_id:me.id});
+    if(S.mode !== 'over' || !r || !r.me || !(r.me.value > 0)) return;
+    el.innerHTML = `<svg><use href="#i-trophy"/></svg> <span>${esc(me.name)}${me.verified ? VB : ''}, you're #${r.me.rank} on ${MAPS[tab].name}!</span>`;
+    el.classList.remove('hidden');
+  }catch(e){}
+}
+$('nameBtn').onclick = openName; $('nameGo').onclick = saveName; $('nameClose').onclick = closeModal;
+$('toBoard').onclick = openBoard; $('boardClose').onclick = closeModal;
+for(const b of document.querySelectorAll('#lbTabs .tab')) b.onclick = ()=>{ if(lbTab === b.dataset.tab) return; lbTab = b.dataset.tab; sfx.click(); loadBoard(false); };
+
+applyTheme(); refreshMissions(); equipModel(eq[MAP]); resetWorld(); refreshMenu(); refreshName(); syncMe();
 $('loading').classList.add('hidden'); show('menu');
 frame();
 </script>
